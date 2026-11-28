@@ -1,0 +1,24 @@
+# Tags: smoke
+# Timeout: 90000
+# Alerts: dismiss
+
+# Open the app, check the reader, then Search and Community. Needs no account.
+app "Josh-Birdwell.Gather-Bible" fresh
+wait_for "Reader settings" timeout:30000
+assert_exists ~"Current chapter"
+
+# Search opens and closes
+tap "Search" type:button
+wait_for "Search the Bible" timeout:10000
+tap "Cancel"
+wait_for "Reader settings" timeout:10000
+
+# Community tab shows both session buttons
+tap "Community" type:button
+wait_for "Start a session" timeout:10000
+assert_exists "Join a session"
+
+# Back to the reader
+tap "Bible" type:button
+wait_for "Reader settings" timeout:10000
+screenshot
