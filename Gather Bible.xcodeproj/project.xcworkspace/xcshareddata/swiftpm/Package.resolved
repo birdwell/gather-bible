@@ -114,8 +114,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/youversion/platform-sdk-swift.git",
       "state" : {
-        "revision" : "df14d4def6b90c2e4d6535202dc43cb2b258d956",
-        "version" : "5.7.0"
+        "revision" : "6127a191cc828fedfcbe7efc7050644ca05e3819",
+        "version" : "5.8.0"
       }
     },
     {
