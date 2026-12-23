@@ -114,8 +114,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/youversion/platform-sdk-swift.git",
       "state" : {
-        "revision" : "df14d4def6b90c2e4d6535202dc43cb2b258d956",
-        "version" : "5.7.0"
+        "revision" : "6127a191cc828fedfcbe7efc7050644ca05e3819",
+        "version" : "5.8.0"
       }
     },
     {
@@ -132,8 +132,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/getsentry/sentry-cocoa/",
       "state" : {
-        "revision" : "733cff2106f706dd2df19b1cc4937ed554f8fe71",
-        "version" : "9.36.0"
+        "revision" : "344d969872e431ccb9c5b4fc1d02fe6933436e9f",
+        "version" : "9.36.1"
       }
     }
   ],
